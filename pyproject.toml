@@ -1,0 +1,23 @@
+[project]
+name = "llm-fact-guard"
+version = "0.1.0"
+description = "A deterministic layer that stops an LLM from inventing skills when tailoring a resume."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "anthropic>=0.40",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+fact-guard = "fact_guard.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["fact_guard"]

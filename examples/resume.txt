@@ -1,0 +1,8 @@
+Natalia — AI Automation & Full-Stack Engineer
+
+4+ years turning business processes into production systems.
+- Python (FastAPI) and JavaScript/React across full-stack products.
+- Automation with n8n and Make; browser automation with Puppeteer.
+- LLM integration (Claude, OpenAI, Gemini), prompt engineering, embeddings.
+- DevOps: Docker, Traefik, nginx, systemd on Linux VPS; Git-based deploys.
+- Data & integrations: Google Sheets/Slides API, Telegram Bot API, Redis, SQL.

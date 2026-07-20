@@ -1,0 +1,8 @@
+Automation Engineer (AI)
+
+We need someone who can own internal automation end to end: design the flow,
+build it, deploy it, keep it running. You will integrate LLMs into business
+workflows and wire up third-party APIs.
+
+Must have: Python, workflow automation (n8n / Make / Zapier), REST APIs,
+containerised deployment. Nice to have: Kubernetes, Terraform, a frontend.
